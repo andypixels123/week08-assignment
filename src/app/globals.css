@@ -4,3 +4,37 @@
   --background: #000000;
   --foreground: #171717;
 }
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  line-height: 1;
+}
+
+a,
+button {
+  cursor: pointer;
+}
+
+form {
+  margin: auto;
+}
+
+input {
+  display: block;
+  width: 100%;
+  background-color: red;
+  margin: 10px 0;
+  padding: 20px;
+}
+
+form,
+input {
+  max-width: 600px;
+}
+
+button {
+  background-color: silver;
+  padding: 20px 40px;
+}
