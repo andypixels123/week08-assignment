@@ -12,6 +12,10 @@
   line-height: 1;
 }
 
+img {
+  margin: auto;
+}
+
 a,
 button {
   cursor: pointer;
